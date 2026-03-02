@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab 4: Sign up Form</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+    <h1>Sign Up Form</h1>
+
+    <form id="signUpForm" action="welcome.html">
+
+        <fieldset>
+            <legend>Sign Up</legend>
+
+            First Name: <input type="text"><br>
+            Last Name: <input type="text"><br>
+            Email: <input type="text"><br>
+            Phone Number: <input type="text"><br><br>
+
+            Zip Code:
+            <input id="zipCode" type="text">
+            <span id="zipError" style="color:red;"></span>
+            <br>
+
+            City: <span id="city"></span><br>
+            Latitude: <span id="latitude"></span><br>
+            Longitude: <span id="longitude"></span><br><br>
+
+            State:
+            <select id="state"></select><br>
+
+            Select a County:
+            <select id="county"></select><br><br>
+
+            Desired Username:
+            <input type="text" id="username">
+            <span id="usernameError"></span>
+            <br><br>
+
+            Password:
+            <input type="password" id="password">
+            <span id="suggestedPwd"></span>
+            <br>
+
+            Type Password Again:
+            <input type="password" id="retypePassword">
+            <span id="passwordError" style="color:red;"></span>
+            <br><br>
+
+            <input type="submit" value="Sign up!">
+
+        </fieldset>
+
+    </form>
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
